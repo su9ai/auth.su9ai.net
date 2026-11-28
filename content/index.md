@@ -1,6 +1,7 @@
 ---
 layout: default
 title: ホーム
+permalink: /
 description: Google アカウントでサインインできるsu9ai専用個人向けサービスの公式ホームページです。
 ---
 
