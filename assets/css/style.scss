@@ -2,10 +2,22 @@
 ---
 
 :root {
+  color-scheme: light dark;
   --text-color: #333;
   --background-color: #fff;
   --brand-color: #2563eb;
   --border-color: #e5e7eb;
+  --muted-color: #6b7280;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text-color: #e5e7eb;
+    --background-color: #0f172a;
+    --brand-color: #93c5fd;
+    --border-color: #334155;
+    --muted-color: #94a3b8;
+  }
 }
 
 * {
@@ -99,11 +111,11 @@ a:hover {
   padding: 1.5rem 0;
   text-align: center;
   font-size: 0.9rem;
-  color: #6b7280;
+  color: var(--muted-color);
 }
 
 .site-footer a {
-  color: #6b7280;
+  color: var(--muted-color);
 }
 
 .copyright {
